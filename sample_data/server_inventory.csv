@@ -1,0 +1,10 @@
+hostname,os,disk_used_pct,mem_used_pct,last_patched,uptime_days,critical_service_status
+web01,Ubuntu 22.04,78,65,2026-07-10,42,running
+web02,Ubuntu 22.04,91,72,2026-07-10,42,running
+db01,Ubuntu 20.04,88,90,2026-03-15,210,running
+db02,Ubuntu 20.04,55,60,2026-07-18,12,stopped
+app01,CentOS 7,95,80,2025-11-02,365,running
+app02,CentOS 7,60,55,2026-07-18,12,running
+lb01,Ubuntu 22.04,40,30,2026-07-18,12,running
+backup01,Ubuntu 20.04,97,45,2026-01-20,300,running
+mon01,Ubuntu 22.04,50,88,2026-07-18,12,running
